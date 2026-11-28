@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: yupi-ai-mcp-Service
+  profiles:
+    active: stdio
+
+server:
+  port: 8127
